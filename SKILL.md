@@ -7,6 +7,8 @@ description: Find 1688 suppliers for Amazon ASINs via image search and backfill 
 
 把一个表格里的每个 ASIN，经「亚马逊主图 → 1688 以图搜图 → 关键词打分 → 独立核对」找到 1688 货源，再回填表格的 E（链接）/F（缩略图）/G（状态）列。
 
+不同列名或列顺序的 Excel 请走[表格列映射](references/sheet_mapping.md)（准备 → 原搜索脚本 → 审核回填）；不要猜列号。
+
 ## 在不同平台使用
 
 WorkBuddy 和豆包工作可从技能页面导入本地包，DeepSeek Harness 可从项目技能目录加载。豆包和 DeepSeek 普通聊天也可以复核已有候选。安装步骤、可复制的任务示例和复核提示词见[三平台使用指南](references/platforms.md)。

@@ -48,7 +48,7 @@ def main():
     print(f"rows with ASIN: {len(rows)}", flush=True)
 
     with sync_playwright() as pw:
-        kw = {"headless": args.headless, "locale": "zh-CN"}
+        kw = {"headless": args.headless}
         if args.channel:
             kw["channel"] = args.channel
         browser = pw.chromium.launch(**kw)

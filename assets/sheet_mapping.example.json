@@ -1,0 +1,12 @@
+{
+  "sheet": "选品表",
+  "header_row": 1,
+  "columns": {
+    "asin": "亚马逊编号",
+    "product_id": "内部SKU",
+    "keywords": "中文搜索词",
+    "link": "1688货源链接",
+    "status": "审核状态",
+    "thumbnail": "商品主图"
+  }
+}
